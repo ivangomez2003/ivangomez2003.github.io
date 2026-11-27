@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mis XV Años • Jimena Magalí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pink:#ff6fae;--rose:#ffd1e6;--blush:#fff0f7;--sky:#7fd3ff;--lilac:#c9a8ff;--gold:#f6b93b;--ink:#6b2a58;--soft:#8a4a76;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;height:auto}
+body{margin:0;font-family:'Fredoka',system-ui,sans-serif;font-size:17px;color:var(--ink);overflow-x:hidden;background:#fff0f7;
+background-image:radial-gradient(circle at 12% 8%,#ffd9ec 0,transparent 38%),radial-gradient(circle at 90% 18%,#d5efff 0,transparent 40%),radial-gradient(circle at 50% 55%,#f1e4ff 0,transparent 45%),radial-gradient(circle at 15% 90%,#ffe9c9 0,transparent 35%),linear-gradient(180deg,#fff7fb,#ffeef7 50%,#f4ecff);background-attachment:fixed}
+#cv{position:fixed;inset:0;width:100%;height:100%;z-index:30;pointer-events:none}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.shine{background:linear-gradient(90deg,#ff5fa2,#c27bff,#4cc3ff,#ff5fa2);background-size:250% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:250% 0}}
+/* portal */
+#portal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 30%,#fff 0,#ffe0f0 45%,#e2d4ff 100%);transition:opacity .9s,transform .9s,visibility .9s}
+#portal.out{opacity:0;transform:scale(1.15);visibility:hidden;pointer-events:none}
+.card{background:rgba(255,255,255,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:3px solid #fff;border-radius:34px;box-shadow:0 18px 50px -12px rgba(255,111,174,.45),0 0 0 3px rgba(255,182,220,.55)}
+.portal-card{max-width:400px;width:100%;padding:30px 24px;text-align:center}
+.seal{width:110px;height:110px;margin:0 auto 12px;border-radius:50%;background:conic-gradient(from 0deg,#ffb3d9,#ffe58a,#9fe0ff,#d9b8ff,#ffb3d9);padding:5px;animation:spin 8s linear infinite,pulse 2.5s ease-in-out infinite}
+.seal div{width:100%;height:100%;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:spin 8s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{filter:drop-shadow(0 0 18px #ff9ccd)}}
+.seal b{font-size:34px;color:var(--pink);line-height:1}.seal small{font-size:11px;letter-spacing:.2em;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;cursor:pointer;font:600 17px 'Fredoka',sans-serif;color:#fff;text-decoration:none;padding:15px 20px;border-radius:999px;background:linear-gradient(135deg,#ff7ab8,#ff4f9a 55%,#c26bff);box-shadow:0 10px 24px rgba(255,79,154,.4);transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 32px rgba(255,79,154,.5)}
+.btn.sky{background:linear-gradient(135deg,#66d0ff,#5aa8ff 60%,#a98bff);box-shadow:0 10px 24px rgba(90,168,255,.4)}
+.btn.wa{background:linear-gradient(135deg,#34d399,#16c47a);box-shadow:0 10px 24px rgba(22,196,122,.4)}
+.bounce{animation:bn 1.6s ease-in-out infinite}@keyframes bn{50%{transform:translateY(-7px)}}
+/* layout */
+main{position:relative;z-index:20;max-width:680px;margin:0 auto;padding:0 16px 110px}
+section{padding:22px 0}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:30px}
+.hero .tag{display:inline-block;padding:7px 20px;border-radius:999px;background:#fff;border:2px dashed var(--pink);color:var(--pink);font-weight:700;letter-spacing:.2em;font-size:13px}
+.hero h1{font-size:clamp(62px,19vw,118px);margin:6px 0 0;line-height:1}
+.hero .ap{font-weight:600;letter-spacing:.22em;font-size:clamp(17px,4.5vw,26px);color:var(--ink);text-transform:uppercase;margin:0}
+.crown{font-size:56px;animation:bn 2.4s ease-in-out infinite;filter:drop-shadow(0 6px 10px rgba(246,185,59,.5))}
+.quote{padding:26px 22px;margin-top:20px;font-size:19px;line-height:1.6}
+.quote em{display:block;font-size:20px;color:var(--soft);margin-bottom:12px}
+.scroll{margin-top:26px;font-weight:600;font-size:13px;letter-spacing:.18em;color:var(--pink);text-decoration:none;text-transform:uppercase}
+.ttl{text-align:center;margin:0 0 6px;font-size:clamp(30px,8vw,40px);font-weight:700;color:var(--pink)}
+.sub{text-align:center;margin:0 0 20px;color:var(--soft)}
+.panel{padding:26px 20px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cd div{border-radius:22px;padding:14px 4px;text-align:center;color:#fff;box-shadow:0 8px 18px rgba(0,0,0,.1)}
+.cd div:nth-child(1){background:linear-gradient(160deg,#ff8cc4,#ff5fa2)}.cd div:nth-child(2){background:linear-gradient(160deg,#8fdcff,#56b8ff)}.cd div:nth-child(3){background:linear-gradient(160deg,#d7b8ff,#a97bff)}.cd div:nth-child(4){background:linear-gradient(160deg,#ffd77a,#ffa94d)}
+.cd b{display:block;font-size:clamp(28px,9vw,44px);line-height:1.1}.cd span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.grid{display:grid;gap:16px}@media(min-width:600px){.grid.two{grid-template-columns:1fr 1fr}}
+.mini{text-align:center;padding:24px 18px;border-radius:26px;background:#fff;border:3px solid var(--rose);display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:space-between}
+.mini .ic{font-size:40px}.mini h3{margin:0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--lilac);font-weight:700}
+.mini p{margin:0}.big{font-size:23px;font-weight:700;color:var(--ink);line-height:1.25}.hl{color:var(--pink);font-weight:600}
+.chip{display:inline-block;margin-top:6px;padding:8px 16px;border-radius:999px;background:#ffe9f4;color:var(--pink);font-weight:700}
+.dots i{display:inline-block;width:22px;height:22px;border-radius:50%;margin:6px 3px 0;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+label{display:block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin:0 0 6px}
+input,select,textarea{width:100%;font:500 16px 'Fredoka',sans-serif;color:var(--ink);padding:14px 16px;border-radius:18px;border:2.5px solid var(--rose);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,111,174,.2)}
+form>div{margin-bottom:16px}
+#pass{display:none;margin-top:22px;text-align:center;padding:26px 18px;border-radius:28px;background:linear-gradient(145deg,#fff,#ffe6f2 60%,#e8f6ff);border:3px dashed var(--pink)}
+#pass h3{font-size:clamp(28px,8vw,40px);margin:6px 0;color:var(--pink)}
+.link{background:none;border:0;color:var(--lilac);font:600 14px 'Fredoka',sans-serif;text-decoration:underline;cursor:pointer;margin-top:12px}
+footer{text-align:center;padding:30px 0 10px}footer p.q{font-size:19px;color:var(--soft);line-height:1.6}footer .script{font-size:clamp(40px,12vw,64px);margin:6px 0}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.22,1,.36,1)}.rv.on{opacity:1;transform:none}
+/* hadas */
+.fairy{position:fixed;z-index:25;pointer-events:none;width:74px;left:-120px;top:20%;filter:drop-shadow(0 0 10px rgba(255,255,255,.95)) drop-shadow(0 0 14px var(--g))}
+.fairy svg{width:100%;height:auto;display:block;animation:bob 1.3s ease-in-out infinite}
+.fairy .w{transform-origin:50% 45%;animation:fl .22s ease-in-out infinite alternate}
+@keyframes fl{to{transform:scaleX(.55)}}@keyframes bob{50%{transform:translateY(-12px) rotate(4deg)}}
+.f1{--g:#ff7ab8;top:14%;animation:cross 22s linear infinite}.f2{--g:#6fcbff;top:48%;width:58px;animation:cross2 28s linear infinite 6s}.f3{--g:#c49bff;top:76%;width:64px;animation:cross 34s linear infinite 12s}
+@keyframes cross{0%{transform:translateX(0) translateY(0)}25%{transform:translateX(30vw) translateY(-40px)}50%{transform:translateX(65vw) translateY(30px)}75%{transform:translateX(100vw) translateY(-30px)}100%{transform:translateX(125vw) translateY(10px)}}
+@keyframes cross2{0%{transform:translateX(125vw) scaleX(-1)}50%{transform:translateX(55vw) translateY(-50px) scaleX(-1)}100%{transform:translateX(-30vw) translateY(20px) scaleX(-1)}}
+#music{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;width:54px;height:54px;border-radius:50%;border:3px solid #fff;background:linear-gradient(135deg,#ff7ab8,#c26bff);font-size:24px;cursor:pointer;box-shadow:0 8px 22px rgba(255,79,154,.5)}
+#toast{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:70;background:#fff;border:3px solid var(--pink);border-radius:20px;padding:12px 18px;font-weight:600;display:none;max-width:90%;text-align:center}
+@media(prefers-reduced-motion:reduce){.fairy,.seal,.bounce,.shine{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<!-- Hadas volando -->
+<div class="fairy f1" aria-hidden="true"></div>
+<div class="fairy f2" aria-hidden="true"></div>
+<div class="fairy f3" aria-hidden="true"></div>
+
+<div id="toast"></div>
+<button id="music" type="button" aria-label="Música">🎵</button>
+
+<div id="portal">
+  <div class="card portal-card">
+    <div class="seal"><div><b>XV</b><small>JIMENA</small></div></div>
+    <p style="margin:0;font-weight:700;letter-spacing:.18em;font-size:13px;color:var(--lilac)">¡ESTÁS INVITADO A UNA NOCHE MÁGICA!</p>
+    <h1 class="script shine" style="font-size:68px;margin:6px 0 4px;line-height:1">Jimena Magalí</h1>
+    <p style="margin:0 0 22px;color:var(--soft)">Un toque de polvo de hadas te espera al abrir esta invitación… 🦋</p>
+    <button id="open" class="btn bounce" type="button">✨ Abrir invitación ✨</button>
+    <p style="font-size:13px;color:var(--soft);margin:14px 0 0">🎶 Se activará una melodía mágica</p>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="crown">👑</div>
+    <span class="tag">✨ MIS XV AÑOS ✨</span>
+    <h1 class="script shine">Jimena Magalí</h1>
+    <p class="ap">Giménez Chávez</p>
+    <div class="card quote">
+      <em>“Dicen que las historias más hermosas comienzan con un deseo susurrado a las estrellas… Hoy ese sueño toma alas, y mi noche mágica no estaría completa sin la luz de tu presencia.”</em>
+      Con el corazón lleno de alegría e ilusión, te invito a celebrar conmigo una noche inolvidable de sueños, música y magia en mis <b class="hl">XV Años</b> 💖
+    </div>
+    <a class="scroll bounce" href="#cuenta">Desliza para ver los detalles ⌄</a>
+  </section>
+
+  <section id="cuenta" class="rv">
+    <div class="card panel">
+      <h2 class="ttl script" style="font-size:46px">Cuenta regresiva mágica</h2>
+      <p class="sub">Falta muy poco para el gran día 🦋</p>
+      <div class="cd"><div><b id="d">00</b><span>Días</span></div><div><b id="h">00</b><span>Horas</span></div><div><b id="m">00</b><span>Min</span></div><div><b id="s">00</b><span>Seg</span></div></div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <div class="card panel">
+      <h2 class="ttl script" style="font-size:46px">La celebración</h2>
+      <p class="sub">Guarda la fecha y acompáñame a vivir esta noche soñada</p>
+      <div class="grid two">
+        <div class="mini"><div class="ic">📅</div><h3>Fecha y hora</h3><p class="big">Viernes 18 de Diciembre</p><p class="hl">de 2026</p><span class="chip">🕘 21:00 hs · Puntual</span></div>
+        <div class="mini"><div class="ic">🏰</div><h3>Lugar</h3><p class="big">Salón de Eventos La Victoria</p><p class="hl">Ciudad de Itá</p>
+          <a class="btn sky" style="margin-top:10px;font-size:14px" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Salon+de+Eventos+La+Victoria+Ita+Paraguay">📍 Ver ubicación en el mapa</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <div class="grid two">
+      <div class="card mini" style="border-radius:34px"><div class="ic">👗</div><h3>Código de vestimenta</h3><p class="big script" style="font-size:38px;font-weight:400;color:var(--pink)">Elegante / Gala</p><p style="color:var(--soft)">Con un toque de brillo y mucha alegría ✨ ¡Ven listo para bailar!</p><div class="dots"><i style="background:#ff9ccd"></i><i style="background:#8fdcff"></i><i style="background:#d7b8ff"></i><i style="background:#ffe08a"></i></div></div>
+      <div class="card mini" style="border-radius:34px"><div class="ic">💌</div><h3>Presente especial</h3><p class="big script" style="font-size:38px;font-weight:400;color:var(--pink)">Lluvia de Sobres</p><p style="color:var(--soft)">Tu presencia y alegría son mi mejor regalo. Si deseas tener un detalle conmigo, habrá un cofre mágico en la recepción 🎁</p></div>
+    </div>
+  </section>
+
+  <section id="confirmar" class="rv">
+    <div class="card panel">
+      <div style="text-align:center"><span class="chip" style="margin:0 0 8px">🎟️ Pase VIP · RSVP</span></div>
+      <h2 class="ttl script" style="font-size:48px">Confirma tu asistencia</h2>
+      <p class="sub">Completa tus datos y envía tu confirmación por WhatsApp al <b class="hl">0991 394311</b></p>
+      <form id="f">
+        <div><label for="n">Nombre y apellido *</label><input id="n" required maxlength="60" placeholder="Escribe tu nombre y apellido" autocomplete="name"></div>
+        <div class="grid two" style="gap:16px">
+          <div style="margin:0"><label for="a">¿Asistirás?</label><select id="a"><option>Sí, ¡ahí estaré! ✨</option><option>No podré asistir 💫</option></select></div>
+          <div style="margin:0"><label for="c">Cantidad de personas</label><select id="c"><option>1 persona</option><option>2 personas</option><option>3 personas</option><option>4 o más personas</option></select></div>
+        </div>
+        <div style="margin-top:16px"><label for="t">Mensaje para Jimena (opcional)</label><textarea id="t" rows="3" maxlength="200" placeholder="Un deseo especial o una canción que quieras bailar…"></textarea></div>
+        <button class="btn wa" type="submit">💚 Confirmar por WhatsApp</button>
+        <p style="text-align:center;font-size:13px;color:var(--soft);margin:10px 0 0">Se abrirá WhatsApp con tu mensaje listo</p>
+      </form>
+      <div id="pass">
+        <div style="font-size:46px">🎟️</div>
+        <small style="font-weight:700;letter-spacing:.2em;color:var(--lilac)">✦ PASE MÁGICO VIP ✦</small>
+        <h3 id="pn" class="script"></h3>
+        <p id="ps" style="font-weight:700;color:var(--pink);margin:4px 0"></p>
+        <p id="pm" style="font-style:italic;color:var(--soft);margin:4px 0 14px"></p>
+        <p style="font-size:14px;color:var(--soft)">Si WhatsApp no se abrió, toca el botón verde:</p>
+        <a id="wl" class="btn wa" target="_blank" rel="noopener noreferrer" href="#">💬 Enviar por WhatsApp</a>
+        <button class="link" id="ed" type="button">Editar mis datos</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rv">
+    <div style="font-size:30px">🦋 ✨ 👑 ✨ 🦋</div>
+    <p class="q">“Gracias por ser parte de mi historia y por iluminar con tu cariño una de las noches más felices de mi vida.”</p>
+    <p class="script shine">Con cariño, Jimena Magalí</p>
+    <p style="font-weight:700;letter-spacing:.14em;font-size:13px;color:var(--pink)">VIERNES 18 DE DICIEMBRE · 21:00 HS · SALÓN LA VICTORIA, ITÁ</p>
+  </footer>
+</main>
+
+<script>
+(function(){
+// ---- Hadas SVG ----
+var cols=[['#ff7ab8','#ffd1e6','#ff4f9a'],['#6fcbff','#d6f0ff','#3aa8f0'],['#c49bff','#eadcff','#9a6bff']];
+document.querySelectorAll('.fairy').forEach(function(el,i){var c=cols[i];
+el.innerHTML='<svg viewBox="0 0 100 100"><g class="w"><path d="M50 48C30 14 6 12 8 32C10 52 36 56 50 52Z" fill="'+c[1]+'" stroke="'+c[0]+'" stroke-width="2" opacity=".9"/><path d="M50 54C32 56 14 76 26 84C38 90 46 68 50 58Z" fill="'+c[1]+'" stroke="'+c[0]+'" stroke-width="2" opacity=".85"/><path d="M50 48C70 14 94 12 92 32C90 52 64 56 50 52Z" fill="'+c[1]+'" stroke="'+c[0]+'" stroke-width="2" opacity=".9"/><path d="M50 54C68 56 86 76 74 84C62 90 54 68 50 58Z" fill="'+c[1]+'" stroke="'+c[0]+'" stroke-width="2" opacity=".85"/></g><circle cx="50" cy="30" r="9" fill="#ffe3cf"/><path d="M41 27C42 17 58 17 59 27C55 22 45 22 41 27Z" fill="#f6b93b"/><circle cx="50" cy="19" r="4" fill="#f6b93b"/><path d="M50 39L38 66H62Z" fill="'+c[0]+'"/><path d="M44 66L42 82M56 66L58 82" stroke="#ffe3cf" stroke-width="3" stroke-linecap="round"/><path d="M58 46L78 34" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M80 24L83 31L90 34L83 37L80 44L77 37L70 34L77 31Z" fill="#ffd54a"/></svg>';});
+
+// ---- Canvas: mariposas y destellos ----
+var cv=document.getElementById('cv'),x=cv.getContext('2d'),W,H,dpr=Math.min(window.devicePixelRatio||1,2);
+function rs(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}rs();addEventListener('resize',rs);
+var pal=[['#ff6fae','#ffc2e0'],['#5cc8ff','#c2ecff'],['#b98cff','#e4d3ff'],['#ffb23f','#ffe2a8'],['#ff8fa3','#ffd3dc'],['#4fe0c0','#c5f6ea'],['#ff5fd2','#ffc4f0']];
+var B=[],S=[],P={x:-999,y:-999,on:false};
+function bf(px,py,burst){var c=pal[Math.random()*pal.length|0];return{x:px==null?Math.random()*W:px,y:py==null?Math.random()*H:py,a:Math.random()*6.28,v:(burst?2.4:.7)+Math.random()*.8,s:(14+Math.random()*16)*(W<500?.8:1),ph:Math.random()*6,c:c,life:burst?420:1e9}}
+var N=W<500?12:20;for(var i=0;i<N;i++)B.push(bf());
+function wing(s,c,ph){var f=Math.abs(Math.sin(ph));var w=s*(.18+.82*f);
+ [1,-1].forEach(function(d){
+  x.save();x.scale(d,1);
+  var g=x.createRadialGradient(w*.5,-s*.2,1,w*.5,-s*.2,s);g.addColorStop(0,c[1]);g.addColorStop(1,c[0]);x.fillStyle=g;
+  x.beginPath();x.moveTo(0,0);x.bezierCurveTo(w*1.3,-s*1.1,w*1.9,-s*.1,w*.2,s*.05);x.fill();
+  x.beginPath();x.moveTo(0,0);x.bezierCurveTo(w*1.1,s*.1,w*1.2,s*1.0,w*.1,s*.6);x.fill();
+  x.fillStyle='rgba(255,255,255,.75)';x.beginPath();x.arc(w*.9,-s*.45,s*.09,0,6.3);x.fill();
+  x.restore();});
+ x.strokeStyle='#7a3c6a';x.lineWidth=2;x.lineCap='round';x.beginPath();x.moveTo(0,-s*.35);x.lineTo(0,s*.5);x.stroke();
+ x.lineWidth=1;x.beginPath();x.moveTo(0,-s*.35);x.lineTo(-s*.2,-s*.6);x.moveTo(0,-s*.35);x.lineTo(s*.2,-s*.6);x.stroke();}
+function spark(px,py,n,burst){for(var i=0;i<n;i++){var c=pal[Math.random()*pal.length|0][0];S.push({x:px,y:py,vx:(Math.random()-.5)*(burst?5:1.2),vy:(Math.random()-.5)*(burst?5:1.2)+.3,l:1,c:c,r:1.5+Math.random()*2.5})}}
+function star(px,py,r,c,a){x.globalAlpha=a;x.fillStyle=c;x.beginPath();for(var i=0;i<8;i++){var rr=i%2?r*.4:r,an=i*Math.PI/4;x.lineTo(px+Math.cos(an)*rr,py+Math.sin(an)*rr)}x.closePath();x.fill()}
+function mv(e){var t=e.touches?e.touches[0]:e;P.x=t.clientX;P.y=t.clientY;P.on=true;if(Math.random()<.5)spark(P.x,P.y,1)}
+addEventListener('mousemove',mv);addEventListener('touchmove',mv,{passive:true});
+addEventListener('touchend',function(){P.on=false});
+addEventListener('pointerdown',function(e){if(e.target.closest('input,select,textarea,button,a'))return;
+ for(var i=0;i<5;i++)B.push(bf(e.clientX,e.clientY,true));spark(e.clientX,e.clientY,22,true);if(B.length>60)B.splice(0,B.length-60)});
+function loop(){x.clearRect(0,0,W,H);
+ B.forEach(function(b,i){b.life--;b.ph+=.28+b.v*.05;
+  b.a+=(Math.random()-.5)*.18;
+  if(P.on){var dx=P.x-b.x,dy=P.y-b.y,d=Math.hypot(dx,dy);if(d<260){var t=Math.atan2(dy,dx),df=Math.atan2(Math.sin(t-b.a),Math.cos(t-b.a));b.a+=df*.06}}
+  var sp=b.v;if(b.life<1e8)sp=Math.max(.8,b.v*.985);
+  b.x+=Math.cos(b.a)*sp;b.y+=Math.sin(b.a)*sp+Math.sin(b.ph*.5)*.4;
+  if(b.x<-40)b.x=W+30;if(b.x>W+40)b.x=-30;if(b.y<-40)b.y=H+30;if(b.y>H+40)b.y=-30;
+  if(Math.random()<.04)spark(b.x,b.y,1);
+  x.save();x.translate(b.x,b.y);x.rotate(b.a+Math.PI/2);x.globalAlpha=.96;wing(b.s,b.c,b.ph);x.restore();
+  if(b.life<=0)B.splice(i,1)});
+ for(var i=S.length-1;i>=0;i--){var p=S[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.l-=.022;if(p.l<=0){S.splice(i,1);continue}star(p.x,p.y,p.r*2.2,p.c,p.l)}
+ x.globalAlpha=1;requestAnimationFrame(loop)}
+loop();
+
+// ---- Música (caja musical) ----
+var AC,playing=false,timer,notes=[523.25,659.25,783.99,880,783.99,659.25,587.33,698.46,880,1046.5,880,783.99,659.25,587.33,523.25,392];
+function tone(f,t){var o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+1.1);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+1.2)}
+function play(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume();}catch(e){return}
+ playing=true;var i=0;(function step(){if(!playing)return;tone(notes[i%notes.length],AC.currentTime);if(i%4==0)tone(notes[i%notes.length]/2,AC.currentTime);i++;timer=setTimeout(step,430)})();mb.textContent='🎵'}
+function stop(){playing=false;clearTimeout(timer);mb.textContent='🔇'}
+var mb=document.getElementById('music');mb.onclick=function(){playing?stop():play()};
+
+// ---- Portal ----
+document.getElementById('open').onclick=function(){document.getElementById('portal').classList.add('out');
+ for(var i=0;i<14;i++)B.push(bf(W/2,H/2,true));spark(W/2,H/2,60,true);play()};
+
+// ---- Cuenta regresiva ----
+var T=new Date(2026,11,18,21,0,0).getTime();
+function tick(){var d=Math.max(0,T-Date.now()),p=function(n){return String(n).padStart(2,'0')};
+ document.getElementById('d').textContent=p(Math.floor(d/864e5));document.getElementById('h').textContent=p(Math.floor(d/36e5)%24);
+ document.getElementById('m').textContent=p(Math.floor(d/6e4)%60);document.getElementById('s').textContent=p(Math.floor(d/1e3)%60)}
+tick();setInterval(tick,1000);
+
+// ---- Aparición al scroll ----
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+
+// ---- RSVP WhatsApp ----
+var f=document.getElementById('f'),pass=document.getElementById('pass');
+f.onsubmit=function(e){e.preventDefault();
+ var n=document.getElementById('n').value.trim(),a=document.getElementById('a').value,c=document.getElementById('c').value,t=document.getElementById('t').value.trim();
+ var msg='¡Hola Jimena! 🦋✨ Soy *'+n+'*.\n'+a+'\nCantidad: '+c+(t?'\nMensaje: '+t:'')+'\n\nConfirmo para tus XV Años, viernes 18 de diciembre 💖';
+ var url='https://wa.me/595991394311?text='+encodeURIComponent(msg);
+ document.getElementById('pn').textContent=n;document.getElementById('ps').textContent=a+' · '+c;document.getElementById('pm').textContent=t?'“'+t+'”':'';
+ document.getElementById('wl').href=url;f.style.display='none';pass.style.display='block';pass.scrollIntoView({behavior:'smooth',block:'center'});
+ for(var i=0;i<10;i++)B.push(bf(W/2,H/2,true));spark(W/2,H/2,50,true);
+ var tt=document.getElementById('toast');tt.textContent='¡Listo! Abriendo WhatsApp… 💚';tt.style.display='block';setTimeout(function(){tt.style.display='none'},3000);
+ window.open(url,'_blank')};
+document.getElementById('ed').onclick=function(){pass.style.display='none';f.style.display='block'};
+})();
+</script>
+</body>
+</html>
